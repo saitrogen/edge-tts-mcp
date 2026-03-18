@@ -7,10 +7,28 @@ Built for **Remotion** video production: outputs MP3 + word-timing JSON.
 
 ---
 
-## Install
+## Install & Use
 
+The easiest way to use this in your MCP clients (like Cursor or VS Code) is via `uvx`:
+
+```json
+{
+  "mcpServers": {
+    "edge-tts": {
+      "command": "uvx",
+      "args": [
+        "--from",
+        "saitrogen-edge-tts-mcp",
+        "edge-tts-mcp"
+      ]
+    }
+  }
+}
+```
+
+Or you can install it using pip:
 ```bash
-pip install -r requirements.txt
+pip install saitrogen-edge-tts-mcp
 ```
 
 ---

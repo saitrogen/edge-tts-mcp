@@ -3,7 +3,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [project]
-name = "edge-tts-mcp"
+name = "saitrogen-edge-tts-mcp"
 version = "0.1.0"
 description = "MCP server for Microsoft Edge TTS — Remotion-optimised with word-timing JSON"
 readme = "README.md"
